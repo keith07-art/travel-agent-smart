@@ -1,0 +1,6 @@
+streamlit
+langchain-ollama
+langchain-core
+langgraph
+requests
+python-multipart
